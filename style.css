@@ -1,0 +1,570 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #172017;
+}
+
+.section-padding {
+    padding: 100px 0px;
+}
+
+.section-small-title,
+.hero-small-title {
+    color: #52ad53;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+
+
+
+.navbar {
+    padding: 15px 0;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+
+
+.navbar-brand {
+    font-size: 1.6rem;
+}
+
+
+
+.navbar-nav {
+    gap: 8px;
+}
+
+
+.navbar .nav-link {
+    color: #222;
+    font-weight: 500;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+
+
+
+.navbar .nav-link:hover {
+    color: #198754;
+}
+
+
+
+.navbar .nav-link.active {
+    color: #198754;
+}
+
+
+
+.dropdown-menu {
+    width: 210px;
+
+    padding: 10px 0;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background-color: white;
+
+    box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+
+
+.dropdown-item {
+    padding: 10px 20px;
+
+    color: #222;
+
+    transition: 0.3s;
+}
+
+
+
+
+.dropdown-item:hover {
+    color: #198754;
+
+    background-color: #f3f8f3;
+}
+
+
+
+.deep-dropdown {
+    position: relative;
+}
+
+
+
+
+.deep-link {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+
+
+
+.deep-link span {
+    margin-left: 30px;
+
+    font-size: 20px;
+}
+
+
+.deep-menu {
+    position: absolute;
+
+    top: 0;
+
+    left: 100%;
+
+    margin-left: 2px;
+
+    display: none;
+}
+
+
+
+
+.deep-dropdown:hover > .deep-menu {
+    display: block;
+}
+
+
+
+.navbar .btn-success {
+    padding: 9px 24px;
+
+    transition: 0.3s;
+}
+
+
+.navbar .btn-success:hover {
+    transform: translateY(-2px);
+}
+
+
+
+.hero-slide {
+
+    min-height: 100vh;
+
+    padding-top: 80px;
+
+    background-position: center;
+    background-size: cover;
+
+    position: relative;
+}
+
+
+
+.slide-one {
+
+    background:
+
+        linear-gradient(
+            rgba(255, 255, 255, 0.88),
+            rgba(255, 255, 255, 0.88)
+        ),
+
+        url("./assets/img1.avif");
+}
+
+
+
+.slide-two {
+
+    background:
+
+        linear-gradient(
+            rgba(255, 255, 255, 0.88),
+            rgba(255, 255, 255, 0.88)
+        ),
+
+        url("./assets/img2.avif");
+}
+
+
+
+.slide-three {
+
+    background:
+
+        linear-gradient(
+            rgba(255, 255, 255, 0.88),
+            rgba(255, 255, 255, 0.88)
+        ),
+
+        url("./assets/img3.avif");
+}
+
+
+.hero-content {
+    width: 750px;
+}
+
+.hero-content h1 {
+    line-height: 1.1;
+}
+
+.hero-content h1 span {
+    color: #52ad53;
+}
+
+.hero-content p {
+
+    width: 650px;
+
+    color: #636b63;
+}
+
+
+
+.carousel-item.active .hero-content {
+
+    animation: heroUp 1s ease;
+}
+
+
+@keyframes heroUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(50px);
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+
+.about-icon {
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-shrink: 0;
+
+    background-color: #e8f7e8;
+
+    border-radius: 50%;
+
+    color: #52ad53;
+
+    font-size: 1.3rem;
+}
+
+
+
+
+.about-img-animation {
+
+    animation: floatImage 3s ease-in-out infinite;
+}
+
+
+@keyframes floatImage {
+
+    0% {
+
+        transform: translateY(0);
+    }
+
+
+    50% {
+
+        transform: translateY(-20px);
+    }
+
+
+    100% {
+
+        transform: translateY(0);
+    }
+
+}
+
+
+
+.services-section {
+
+    background-color: #f7faf7;
+}
+
+
+.service-card {
+
+    padding: 40px 30px;
+
+    background-color: white;
+
+    border: 1px solid #e7e7e7;
+
+    border-radius: 18px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.service-icon {
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background-color: #e8f7e8;
+
+    border-radius: 15px;
+
+    color: #52ad53;
+
+    font-size: 1.8rem;
+}
+
+
+.service-link {
+
+    color: #52ad53;
+
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+
+
+
+.service-card:hover {
+
+    transform: translateY(-12px);
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+
+.stat-item {
+    background-color: #59B969;
+    height:120px;
+    animation: statAppear 0.8s ease forwards;
+}
+
+.stat-item:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.stat-item:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.stat-item:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.stat-item:nth-child(4) {
+    animation-delay: 0.8s;
+}
+
+@keyframes statAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.cta-box {
+
+    padding: 80px 30px;
+
+    background-color: #55b956;
+
+    border-radius: 25px;
+
+    color: white;
+}
+
+
+
+.pulse-button {
+
+    animation: pulse 2s infinite;
+}
+
+
+@keyframes pulse {
+
+    0% {
+
+        transform: scale(1);
+
+        box-shadow:
+            0 0 0 0 rgba(255, 255, 255, 0.7);
+    }
+
+
+    70% {
+
+        transform: scale(1.05);
+
+        box-shadow:
+            0 0 0 18px rgba(255, 255, 255, 0);
+    }
+
+
+    100% {
+
+        transform: scale(1);
+
+        box-shadow:
+            0 0 0 0 rgba(255, 255, 255, 0);
+    }
+
+}
+
+
+
+.footer {
+
+    padding: 70px 0 30px;
+    
+    margin-top:50px;
+    
+
+    background-color: #111811;
+
+    color: #bfc7bf;
+}
+
+
+.footer h4,
+.footer h5 {
+
+    color: white;
+}
+
+
+.footer a {
+
+    display: inline-block;
+
+    margin-bottom: 8px;
+
+    color: #bfc7bf;
+
+    text-decoration: none;
+}
+
+
+.footer a:hover {
+
+    color: #6bc66c;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .section-padding {
+
+        padding: 70px 0;
+    }
+
+
+    .hero-content h1 {
+
+        font-size: 2.7rem;
+    }
+
+
+    .hero-content p {
+
+        font-size: 1rem;
+    }
+
+
+    .cta-box {
+
+        padding: 60px 20px;
+    }
+
+}
+@media (min-width:769px) and (max-width: 991px) {
+
+    .navbar-nav {
+        padding-top: 20px;
+
+        align-items: flex-start !important;
+    }
+
+
+    .navbar .nav-link {
+        padding: 10px 0;
+    }
+
+
+    .navbar .btn-success {
+        margin-top: 10px;
+
+        margin-bottom: 10px;
+    }
+
+
+    /* Keep deep dropdown inside mobile navbar */
+
+    .deep-menu {
+        position: static;
+
+        margin-left: 20px;
+
+        box-shadow: none;
+    }
+
+}
